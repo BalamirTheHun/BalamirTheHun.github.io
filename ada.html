@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balamir's New Life Island – Balamir's Studio</title><meta name="description" content="Her şeyi geride bırak, Ege'de ıssız bir adada balık tut, ev kur, adaları keşfet."><meta property="og:title" content="Balamir's New Life Island – Balamir's Studio"><meta property="og:image" content="https://balamirsstudio.com/img/hero.webp">
+<link rel="icon" href="img/tilky_icon.webp"><style>
+:root{--navy:#0b0f3a;--gold:#f7a90c;--cream:#fff7ea;--ink:#1d1d2b;--muted:#5d6077;--ember:#e0611a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+a{color:#c4570d}
+.nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:26px;padding:22px 5vw;background:linear-gradient(rgba(5,6,25,.55),rgba(5,6,25,0))}
+.nav.solid{position:sticky;background:rgba(11,15,58,.97)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:24px;color:var(--gold);text-decoration:none;margin-right:auto;letter-spacing:-.3px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.logo img{width:40px;height:40px;border-radius:10px}
+.nav>a.l,.dd>span{white-space:nowrap;color:#fff;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.6);cursor:pointer}
+.nav>a.l:hover,.dd:hover>span{color:var(--gold)}
+.dd{position:relative}.dd .m{display:none;position:absolute;right:0;top:100%;padding-top:12px}
+.dd:hover .m,.dd:focus-within .m{display:block}
+.dd .m div{background:rgba(11,15,58,.97);border:1px solid rgba(247,169,12,.35);border-radius:14px;padding:8px;min-width:260px}
+.dd .m a{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;padding:8px 10px;border-radius:10px;font-weight:600}
+.dd .m a:hover{background:rgba(247,169,12,.15)}.dd .m img{width:34px;height:34px;border-radius:8px}
+.hero{position:relative;min-height:100vh;background:#1a0f08 url(img/hero.webp) center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,6,20,.55) 0,rgba(8,6,20,.1) 55%,rgba(8,6,20,0) 100%)}
+.hcopy{position:relative;padding:0 5vw;margin-bottom:auto;margin-top:32vh;max-width:640px}
+.hcopy p{color:#fff;font-size:clamp(17px,2vw,22px);text-shadow:0 2px 10px rgba(0,0,0,.7);margin:0 0 26px}
+.btn{display:inline-block;background:var(--gold);color:#1a1205;font-weight:800;padding:14px 30px;border-radius:999px;text-decoration:none;letter-spacing:.8px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.strip{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:18px 5vw 26px;background:linear-gradient(rgba(6,6,20,0),rgba(6,6,20,.85) 40%)}
+.card{display:flex;align-items:center;gap:12px;background:rgba(10,12,40,.72);border:1px solid rgba(247,169,12,.3);border-radius:16px;padding:10px;text-decoration:none;color:#fff;backdrop-filter:blur(6px);transition:transform .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card img{width:58px;height:58px;border-radius:12px;object-fit:cover}
+.card b{display:block;font-size:15px;line-height:1.25}.card small{color:#cfd2ff;font-size:12px}
+.soon{display:inline-block;background:#b3261e;color:#fff;font-size:10px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:.6px}
+section{max-width:1150px;margin:auto;padding:80px 5vw}
+h2{font-size:36px;margin:0 0 8px;color:var(--navy)}.sub{color:var(--muted);margin:0 0 34px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.g{background:#fff;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 10px 30px rgba(11,15,58,.08);transition:transform .2s}
+.g:hover{transform:translateY(-5px)}.g>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.g div{padding:18px 22px 22px}.g h3{margin:0 0 6px;color:var(--navy);font-size:22px}.g p{margin:0;color:var(--muted)}
+.band{background:var(--navy) url(img/balamir.webp) center/cover;position:relative;color:#fff;max-width:none;padding:0}
+.band .in{position:relative;max-width:1150px;margin:auto;padding:110px 5vw;background:linear-gradient(90deg,rgba(8,6,20,.85),rgba(8,6,20,.2))}
+.band h2{color:var(--gold)}.band p{max-width:560px;font-size:18px}
+.box{background:#fff;border-radius:18px;padding:22px 26px;box-shadow:0 6px 20px rgba(11,15,58,.06)}
+.legal{font-size:14px;color:#444}.legal h2{font-size:22px;margin-top:34px}
+footer{background:var(--navy);color:#aeb2e6;text-align:center;padding:34px 20px;font-size:14px}footer a{color:#ffd27a;margin:0 8px}
+.page-hero{position:relative;min-height:62vh;background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.page-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,6,25,.35),rgba(5,6,25,.85))}
+.page-hero .t{position:relative;max-width:1150px;width:100%;margin:auto;padding:0 5vw 46px;display:flex;gap:20px;align-items:center;color:#fff}
+.page-hero .t img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.page-hero h1{margin:0;font-size:clamp(30px,5vw,54px);line-height:1.1}.page-hero .tag{color:#ffd27a;font-weight:700}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.two img{width:100%;border-radius:18px;box-shadow:0 10px 30px rgba(11,15,58,.15)}
+ul.f li{margin:6px 0}.stores{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.store{background:var(--navy);color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:700}.store.off{background:#e6e3dc;color:#6b6b78}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}.shots img{width:100%;border-radius:14px}
+@media(max-width:900px){.strip{grid-template-columns:1fr 1fr}.grid,.two,.shots{grid-template-columns:1fr}.nav{gap:14px}.nav>a.l.h{display:none}.hcopy{margin-top:22vh}}
+@media(max-width:520px){.hero{background-position:72% center}.nav>a.l,.dd>span{font-size:13px;letter-spacing:.5px}.nav{gap:12px;padding:16px 4vw}.strip{grid-template-columns:1fr}.card img{width:44px;height:44px}.logo span{display:none}}
+</style></head><body><nav class="nav solid"><a class="logo" href="index.html"><img src="img/tilky_icon.webp" alt=""><span>Balamir's Studio</span></a>
+<div class="dd" tabindex="0"><span>Oyunlar ▾</span><div class="m"><div><a href="mahalle.html"><img src="img/mahalle_icon.webp" alt="">Mahalle Maçı Ligi 2000</a><a href="tilky.html"><img src="img/tilky_icon.webp" alt="">Tilky: Play & Learn</a><a href="ada.html"><img src="img/nli_icon.webp" alt="">Balamir's New Life Island</a><a href="kiyamet.html"><img src="img/zombi_icon.webp" alt="">Kıyamet Günü: Toros Vadisi</a></div></div></div>
+<a class="l" href="hakkimizda.html">Hakkımızda</a><a class="l" href="index.html#iletisim">İletişim</a></nav><div class="page-hero" style="background-image:url(img/nli_shot1.webp)"><div class="t"><img src="img/nli_icon.webp" alt=""><div><div class="tag">Ada hayatı · Balıkçılık · Hayatta kalma</div><h1>Balamir's New Life Island</h1></div></div></div>
+<section><p>Çağdaş her şeyini kaybetti ve sıfırdan başlamak için Ege'de ıssız bir adaya gitti. Balık tut, sandalını yap, evini kur, adalar arasında kürek çek ve batık gemilerdeki antik hazineleri bul.</p><ul class="f"><li>Balıkçılık, ağ ve zıpkınla avcılık, yemek pişirme</li><li>Ev, çadır ve gemi inşası</li><li>Kaptan Cevdet, gizemli dalgıç Sezen ve diğer hayatta kalanlar</li><li>Keşfedilecek onlarca ada, köpekbalıkları ve dev ahtapotlar</li></ul><div class="stores"><a class="store" href="https://apps.apple.com/app/id6847085859">App Store'dan indir</a><span class="store off">Google Play · Yakında</span></div><div class="shots"><img src="img/nli_shot2.webp" alt="" loading="lazy"></div></section><footer><a href="index.html#oyunlar">Oyunlar</a>·<a href="hakkimizda.html">Hakkımızda</a>·<a href="index.html#iletisim">İletişim</a>·<a href="index.html#gizlilik">Gizlilik</a><br><br>© 2026 Balamir's Studio · Written &amp; Directed by Selçuk Can Oyuk</footer></body></html>

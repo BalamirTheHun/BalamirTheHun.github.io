@@ -1,113 +1,66 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Balamir's Studio – Bağımsız oyun stüdyosu</title>
-<meta name="description" content="Balamir's Studio: Mahalle Maçı Ligi 2000, Tilky: Play & Learn ve Balamir's New Life Island'ın yapımcısı bağımsız oyun stüdyosu.">
-<meta property="og:title" content="Balamir's Studio">
-<meta property="og:description" content="Sevgiyle yapılmış bağımsız oyunlar ve uygulamalar.">
-<meta property="og:image" content="https://balamirsstudio.com/img/tilky_icon.webp">
-<link rel="icon" href="img/tilky_icon.webp">
-<style>
-:root{--navy:#0b0f4a;--navy2:#141a66;--gold:#f7a90c;--cream:#fff7ea;--ink:#1d1d2b;--muted:#5d6077}
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balamir's Studio – Bağımsız oyun stüdyosu</title><meta name="description" content="Balamir's Studio: bağımsız oyun stüdyosu."><meta property="og:title" content="Balamir's Studio – Bağımsız oyun stüdyosu"><meta property="og:image" content="https://balamirsstudio.com/img/hero.webp">
+<link rel="icon" href="img/tilky_icon.webp"><style>
+:root{--navy:#0b0f3a;--gold:#f7a90c;--cream:#fff7ea;--ink:#1d1d2b;--muted:#5d6077;--ember:#e0611a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
 a{color:#c4570d}
-header{position:sticky;top:0;z-index:10;background:rgba(11,15,74,.96);backdrop-filter:blur(6px)}
-nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
-.logo{font-weight:900;font-size:22px;color:var(--gold);text-decoration:none;letter-spacing:-.5px;margin-right:auto}
-nav a.l{color:#e8e9ff;text-decoration:none;font-weight:600;font-size:15px}nav a.l:hover{color:var(--gold)}
-.hero{background:radial-gradient(circle at 75% 30%,#2a33a8 0,var(--navy) 55%);color:#fff;text-align:center;padding:90px 20px 110px}
-.hero h1{font-size:clamp(44px,8vw,86px);line-height:1;margin:0;color:var(--gold);font-weight:900;letter-spacing:-2px}
-.hero p{font-size:clamp(17px,2.4vw,22px);max-width:640px;margin:22px auto 34px;color:#dfe1ff}
-.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;padding:14px 28px;border-radius:999px;text-decoration:none}
-.icons{display:flex;justify-content:center;gap:18px;margin-top:46px}
-.icons img{width:86px;height:86px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-section{max-width:1100px;margin:auto;padding:70px 20px}
-h2{font-size:34px;margin:0 0 10px;color:var(--navy)}
-.sub{color:var(--muted);margin:0 0 36px;font-size:18px}
-.game{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:center;background:#fff;border-radius:24px;padding:28px;margin-bottom:34px;box-shadow:0 8px 30px rgba(11,15,74,.08)}
-.game:nth-child(even){grid-template-columns:1.15fr 1fr}.game:nth-child(even) .shots{order:-1}
-.gh{display:flex;gap:16px;align-items:center;margin-bottom:12px}
-.gh img{width:72px;height:72px;border-radius:18px}
-.gh h3{margin:0;font-size:24px;color:var(--navy)}.tag{font-size:13px;color:var(--muted);font-weight:600}
-.shots{display:grid;gap:10px}.shots img{width:100%;border-radius:14px;display:block}
-.shots.two{grid-template-columns:1fr 1fr}
-.stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.store{background:var(--navy);color:#fff;text-decoration:none;padding:10px 18px;border-radius:12px;font-weight:700;font-size:14px}
-.store.soon{background:#e6e3dc;color:#6b6b78;cursor:default}
-ul.f{padding-left:20px;margin:10px 0}
-.about{background:var(--navy);color:#e6e7ff;max-width:none}
-.about .in{max-width:1100px;margin:auto}.about h2{color:var(--gold)}
-.box{background:#fff;border-radius:18px;padding:20px 24px;box-shadow:0 6px 20px rgba(11,15,74,.06)}
-.legal h2{font-size:26px;margin-top:40px}.legal{font-size:15px}
-footer{background:var(--navy);color:#aeb2e6;text-align:center;padding:30px 20px;font-size:14px}
-@media(max-width:820px){.game,.game:nth-child(even){grid-template-columns:1fr}.game:nth-child(even) .shots{order:0}nav a.l.h{display:none}}
-</style>
-</head>
-<body>
-<header><nav><a class="logo" href="#">Balamir's Studio</a><a class="l" href="#oyunlar">Oyunlar</a><a class="l h" href="#hakkimizda">Hakkımızda</a><a class="l" href="#destek">Destek</a><a class="l h" href="#gizlilik">Gizlilik</a></nav></header>
-
-<div class="hero">
-<h1>Balamir's Studio</h1>
-<p>Küçük bir bağımsız stüdyo. Mahalle futbolundan ıssız adalara, dil öğrenmekten hikâyelere kadar sevgiyle oyunlar yapıyoruz.</p>
-<a class="btn" href="#oyunlar">Oyunlarımızı keşfet</a>
-<div class="icons"><img src="img/mahalle_icon.webp" alt="Mahalle Maçı Ligi 2000"><img src="img/tilky_icon.webp" alt="Tilky: Play & Learn"><img src="img/nli_icon.webp" alt="Balamir's New Life Island"></div>
-</div>
-
-<section id="oyunlar">
-<h2>Oyunlarımız</h2>
-<p class="sub">Telefonunda oynayabileceğin oyunlar ve uygulamalar.</p>
-
-<div class="game">
-<div>
-<div class="gh"><img src="img/mahalle_icon.webp" alt=""><div><h3>Mahalle Maçı Ligi 2000</h3><div class="tag">Futbol menajerlik · Türkçe</div></div></div>
-<p>Mahallenin abisi olarak takımını kur, sokak lakaplı oyuncuları yönet ve hiç şampiyon olmamış takımını zirveye taşı. Annesi eve çağıran forvetler, sahaya dalan köpekler ve patlayan toplar: mahalle maçının tüm kaosu burada.</p>
-<ul class="f"><li>3 lig, kupa ve Avrupa turnuvaları</li><li>Transfer, antrenman, sponsorlar ve harika çocuklar</li><li>Kart koleksiyonu ve hafıza oyunu "kağıt oyna"</li></ul>
-<div class="stores"><span class="store soon">App Store · Yakında</span><span class="store soon">Google Play · Yakında</span></div>
-</div>
-<div class="shots"><img src="img/mahalle_shot1.webp" alt="Mahalle Maçı ekran görüntüsü" loading="lazy"><div class="shots two"><img src="img/mahalle_shot2.webp" alt="" loading="lazy"><img src="img/mahalle_kutlama.webp" alt="" loading="lazy"></div></div>
-</div>
-
-<div class="game">
-<div>
-<div class="gh"><img src="img/tilky_icon.webp" alt=""><div><h3>Tilky: Play &amp; Learn</h3><div class="tag">Dil öğrenme · 8 dil</div></div></div>
-<p>Sevimli tilkimiz Tilky ile oynayarak dil öğren. Mini oyunlar, resimli hikâyeler ve gün boyu gelen kelime bildirimleriyle İngilizce, Rusça, Almanca, Fransızca, İtalyanca, İspanyolca, Lehçe ve Türkçe pratiği.</p>
-<ul class="f"><li>Kelime ve cümle oyunları</li><li>Resimli kısa hikâyeler</li><li>A/B/C seviyeleri</li></ul>
-<div class="stores"><a class="store" href="https://apps.apple.com/app/id6846521296">App Store'dan indir</a><span class="store soon">Google Play · Yakında</span></div>
-</div>
-<div class="shots"><img src="img/tilky_oyunlar.webp" alt="Tilky oyunları" loading="lazy"></div>
-</div>
-
-<div class="game">
-<div>
-<div class="gh"><img src="img/nli_icon.webp" alt=""><div><h3>Balamir's New Life Island</h3><div class="tag">Ada hayatı · Balıkçılık · Hayatta kalma</div></div></div>
-<p>Her şeyi geride bırak ve Ege'de ıssız bir adada yeni bir hayata başla. Balık tut, sandalını yap, evini kur, adaları keşfet ve batık gemilerdeki hazineleri bul.</p>
-<ul class="f"><li>Balıkçılık ve yemek pişirme</li><li>Ev ve gemi inşası</li><li>Keşfedilecek onlarca ada</li></ul>
-<div class="stores"><a class="store" href="https://apps.apple.com/app/id6847085859">App Store'dan indir</a><span class="store soon">Google Play · Yakında</span></div>
-</div>
-<div class="shots two"><img src="img/nli_shot1.webp" alt="New Life Island ekran görüntüsü" loading="lazy"><img src="img/nli_shot2.webp" alt="" loading="lazy"></div>
-</div>
-</section>
-
-<section class="about" id="hakkimizda"><div class="in">
-<h2>Hakkımızda</h2>
-<p>Balamir's Studio, oyun tasarlamayı hayal eden bir senaristin kurduğu bağımsız bir stüdyodur. Oyunlarımızı yazıp yönetirken hikâyeye, mizaha ve küçük detaylara önem veriyoruz. Uygulamalarımız ücretsizdir; giriş istemez ve kişisel bilgilerini toplamaz.</p>
-<p><b>Yazan &amp; Yöneten:</b> Selçuk Can Oyuk</p>
-</div></section>
-
-<section id="destek">
-<h2>Destek / Support</h2>
-<div class="box">
-<p>Soru, hata bildirimi ve önerileriniz için bize e-posta gönderebilirsiniz.<br>For questions, bug reports and suggestions, please email us:</p>
-<p><b><a href="mailto:selcukoyuk.1@gmail.com">selcukoyuk.1@gmail.com</a></b></p>
-<p>Genellikle birkaç gün içinde yanıt veriyoruz. / We usually reply within a few days.</p>
-</div>
-</section>
-
-<section class="legal">
-<h2 id="gizlilik">Gizlilik Politikası</h2>
+.nav{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:26px;padding:22px 5vw;background:linear-gradient(rgba(5,6,25,.55),rgba(5,6,25,0))}
+.nav.solid{position:sticky;background:rgba(11,15,58,.97)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:24px;color:var(--gold);text-decoration:none;margin-right:auto;letter-spacing:-.3px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.logo img{width:40px;height:40px;border-radius:10px}
+.nav>a.l,.dd>span{white-space:nowrap;color:#fff;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.6);cursor:pointer}
+.nav>a.l:hover,.dd:hover>span{color:var(--gold)}
+.dd{position:relative}.dd .m{display:none;position:absolute;right:0;top:100%;padding-top:12px}
+.dd:hover .m,.dd:focus-within .m{display:block}
+.dd .m div{background:rgba(11,15,58,.97);border:1px solid rgba(247,169,12,.35);border-radius:14px;padding:8px;min-width:260px}
+.dd .m a{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;padding:8px 10px;border-radius:10px;font-weight:600}
+.dd .m a:hover{background:rgba(247,169,12,.15)}.dd .m img{width:34px;height:34px;border-radius:8px}
+.hero{position:relative;min-height:100vh;background:#1a0f08 url(img/hero.webp) center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,6,20,.55) 0,rgba(8,6,20,.1) 55%,rgba(8,6,20,0) 100%)}
+.hcopy{position:relative;padding:0 5vw;margin-bottom:auto;margin-top:32vh;max-width:640px}
+.hcopy p{color:#fff;font-size:clamp(17px,2vw,22px);text-shadow:0 2px 10px rgba(0,0,0,.7);margin:0 0 26px}
+.btn{display:inline-block;background:var(--gold);color:#1a1205;font-weight:800;padding:14px 30px;border-radius:999px;text-decoration:none;letter-spacing:.8px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.strip{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:18px 5vw 26px;background:linear-gradient(rgba(6,6,20,0),rgba(6,6,20,.85) 40%)}
+.card{display:flex;align-items:center;gap:12px;background:rgba(10,12,40,.72);border:1px solid rgba(247,169,12,.3);border-radius:16px;padding:10px;text-decoration:none;color:#fff;backdrop-filter:blur(6px);transition:transform .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card img{width:58px;height:58px;border-radius:12px;object-fit:cover}
+.card b{display:block;font-size:15px;line-height:1.25}.card small{color:#cfd2ff;font-size:12px}
+.soon{display:inline-block;background:#b3261e;color:#fff;font-size:10px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:.6px}
+section{max-width:1150px;margin:auto;padding:80px 5vw}
+h2{font-size:36px;margin:0 0 8px;color:var(--navy)}.sub{color:var(--muted);margin:0 0 34px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.g{background:#fff;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 10px 30px rgba(11,15,58,.08);transition:transform .2s}
+.g:hover{transform:translateY(-5px)}.g>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.g div{padding:18px 22px 22px}.g h3{margin:0 0 6px;color:var(--navy);font-size:22px}.g p{margin:0;color:var(--muted)}
+.band{background:var(--navy) url(img/balamir.webp) center/cover;position:relative;color:#fff;max-width:none;padding:0}
+.band .in{position:relative;max-width:1150px;margin:auto;padding:110px 5vw;background:linear-gradient(90deg,rgba(8,6,20,.85),rgba(8,6,20,.2))}
+.band h2{color:var(--gold)}.band p{max-width:560px;font-size:18px}
+.box{background:#fff;border-radius:18px;padding:22px 26px;box-shadow:0 6px 20px rgba(11,15,58,.06)}
+.legal{font-size:14px;color:#444}.legal h2{font-size:22px;margin-top:34px}
+footer{background:var(--navy);color:#aeb2e6;text-align:center;padding:34px 20px;font-size:14px}footer a{color:#ffd27a;margin:0 8px}
+.page-hero{position:relative;min-height:62vh;background-size:cover;background-position:center;display:flex;align-items:flex-end}
+.page-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,6,25,.35),rgba(5,6,25,.85))}
+.page-hero .t{position:relative;max-width:1150px;width:100%;margin:auto;padding:0 5vw 46px;display:flex;gap:20px;align-items:center;color:#fff}
+.page-hero .t img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.page-hero h1{margin:0;font-size:clamp(30px,5vw,54px);line-height:1.1}.page-hero .tag{color:#ffd27a;font-weight:700}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.two img{width:100%;border-radius:18px;box-shadow:0 10px 30px rgba(11,15,58,.15)}
+ul.f li{margin:6px 0}.stores{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.store{background:var(--navy);color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:700}.store.off{background:#e6e3dc;color:#6b6b78}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}.shots img{width:100%;border-radius:14px}
+@media(max-width:900px){.strip{grid-template-columns:1fr 1fr}.grid,.two,.shots{grid-template-columns:1fr}.nav{gap:14px}.nav>a.l.h{display:none}.hcopy{margin-top:22vh}}
+@media(max-width:520px){.hero{background-position:72% center}.nav>a.l,.dd>span{font-size:13px;letter-spacing:.5px}.nav{gap:12px;padding:16px 4vw}.strip{grid-template-columns:1fr}.card img{width:44px;height:44px}.logo span{display:none}}
+</style></head><body><div class="hero"><nav class="nav"><a class="logo" href="index.html"><img src="img/tilky_icon.webp" alt=""><span>Balamir's Studio</span></a>
+<div class="dd" tabindex="0"><span>Oyunlar ▾</span><div class="m"><div><a href="mahalle.html"><img src="img/mahalle_icon.webp" alt="">Mahalle Maçı Ligi 2000</a><a href="tilky.html"><img src="img/tilky_icon.webp" alt="">Tilky: Play & Learn</a><a href="ada.html"><img src="img/nli_icon.webp" alt="">Balamir's New Life Island</a><a href="kiyamet.html"><img src="img/zombi_icon.webp" alt="">Kıyamet Günü: Toros Vadisi</a></div></div></div>
+<a class="l" href="hakkimizda.html">Hakkımızda</a><a class="l" href="index.html#iletisim">İletişim</a></nav>
+<div class="hcopy"><p>Bağımsız oyun stüdyosu. Mahalle futbolundan ıssız adalara, dil öğrenmekten zombilerle dolu vadilere kadar sevgiyle oyunlar yapıyoruz.</p><a class="btn" href="#oyunlar">OYUNLARIMIZI KEŞFET</a></div>
+<div class="strip"><a class="card" href="mahalle.html"><img src="img/mahalle_icon.webp" alt=""><span><b>Mahalle Maçı Ligi 2000</b><small>Futbol menajerlik</small></span></a><a class="card" href="tilky.html"><img src="img/tilky_icon.webp" alt=""><span><b>Tilky: Play & Learn</b><small>Dil öğrenme</small></span></a><a class="card" href="ada.html"><img src="img/nli_icon.webp" alt=""><span><b>Balamir's New Life Island</b><small>Ada hayatı & balıkçılık</small></span></a><a class="card" href="kiyamet.html"><img src="img/zombi_icon.webp" alt=""><span><b>Kıyamet Günü: Toros Vadisi</b><small>Zombi hayatta kalma</small> <span class=soon>YAKINDA</span></span></a></div></div>
+<section id="oyunlar"><h2>Oyunlarımız</h2><p class="sub">Telefonunda oynayabileceğin oyunlar ve uygulamalar.</p><div class="grid"><a class="g" href="mahalle.html"><img src="img/mahalle_shot1.webp" alt="Mahalle Maçı Ligi 2000" loading="lazy"><div><h3>Mahalle Maçı Ligi 2000</h3><p>Mahallenin abisi ol, sokak lakaplı oyuncularla takımını kur ve hiç şampiyon olmamış takımını zirveye taşı.</p></div></a><a class="g" href="tilky.html"><img src="img/tilky_oyunlar.webp" alt="Tilky: Play & Learn" loading="lazy"><div><h3>Tilky: Play & Learn</h3><p>Sevimli tilkimiz Tilky ile oynayarak 8 dilde kelime ve cümle öğren.</p></div></a><a class="g" href="ada.html"><img src="img/nli_shot1.webp" alt="Balamir's New Life Island" loading="lazy"><div><h3>Balamir's New Life Island</h3><p>Her şeyi geride bırak, Ege'de ıssız bir adada balık tut, ev kur, adaları keşfet.</p></div></a><a class="g" href="kiyamet.html"><img src="img/zombi_kapak.webp" alt="Kıyamet Günü: Toros Vadisi" loading="lazy"><div><h3>Kıyamet Günü: Toros Vadisi <span class=soon>YAKINDA</span></h3><p>Toros eteklerindeki köylerde sessizce hayatta kal, kurtulanları bul ve limana ulaş.</p></div></a></div></section>
+<section class="band"><div class="in"><h2>Adımız nereden geliyor?</h2><p>Balamir, Avrupa Hunlarının bilinen ilk hükümdarıdır. Stüdyomuza onun adını verdik; köklerimizi unutmamak ve tarihin bir parçası olduğumuzu hatırlamak için.</p><a class="btn" href="hakkimizda.html">HİKÂYEMİZİ OKU</a></div></section>
+<section id="iletisim"><h2>İletişim</h2><p class="sub">Soru, hata bildirimi, öneri ya da iş birliği için bize yazabilirsiniz.</p>
+<div class="box" id="destek"><p><b>E-posta:</b> <a href="mailto:selcukoyuk.1@gmail.com">selcukoyuk.1@gmail.com</a></p><p>Genellikle birkaç gün içinde yanıt veriyoruz.<br><i>For support, questions or bug reports, please email us. We usually reply within a few days.</i></p></div></section>
+<section class="legal"><h2 id="gizlilik">Gizlilik Politikası</h2>
 <p><i>Son güncelleme: 16 Aralık 2026</i></p>
 <p>Bu politika, Balamir's Studio tarafından yayınlanan Mahalle Maçı Ligi 2000, Tilky: Play &amp; Learn ve Balamir's New Life Island (Yeni Hayat Adası) uygulamaları için geçerlidir.</p>
 <ul>
@@ -134,8 +87,4 @@ footer{background:var(--navy);color:#aeb2e6;text-align:center;padding:30px 20px;
 <li><b>Changes:</b> Any updates to this policy will be posted on this page.</li>
 <li><b>Contact:</b> <a href="mailto:selcukoyuk.1@gmail.com">selcukoyuk.1@gmail.com</a></li>
 </ul>
-</section>
-
-<footer>© 2026 Balamir's Studio · Written &amp; Directed by Selçuk Can Oyuk</footer>
-</body>
-</html>
+</section><footer><a href="index.html#oyunlar">Oyunlar</a>·<a href="hakkimizda.html">Hakkımızda</a>·<a href="index.html#iletisim">İletişim</a>·<a href="index.html#gizlilik">Gizlilik</a><br><br>© 2026 Balamir's Studio · Written &amp; Directed by Selçuk Can Oyuk</footer></body></html>
